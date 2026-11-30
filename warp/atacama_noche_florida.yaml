@@ -3,6 +3,9 @@ accent: '#BCA0DD'
 cursor: '#BCA0DD'
 background: '#0B1724'
 foreground: '#E7EEF3'
+background_image:
+  path: 'atacama_noche_florida.png'
+  opacity: 100
 details: darker
 terminal_colors:
   normal:

@@ -1,6 +1,6 @@
 # Atacama Theme · Warp
 
-**Los seis temas Atacama para el terminal Warp: uno de día y uno de noche para cada marca de la commente.me.**
+**Los seis temas Atacama para el terminal Warp: uno de día y uno de noche para cada marca de la commente.me, con la Textura de ladrillos y el cielo estrellado de fondo.**
 
 | Tema | Marca | Fondo | Acento |
 | --- | --- | --- | --- |
@@ -13,17 +13,19 @@
 
 ## Instalación
 
-Baja `atacama-temas-warp.zip` de la [última versión](https://github.com/commentemeapp/atacama-theme/releases/latest), descomprímelo y copia los temas:
+Baja `atacama-temas-warp.zip` de la [última versión](https://github.com/commentemeapp/atacama-theme/releases/latest), descomprímelo y copia los temas con sus fondos:
 
 ```sh
-mkdir -p ~/.warp/themes && cp atacama-warp/themes/*.yaml ~/.warp/themes/
+mkdir -p ~/.warp/themes && cp atacama-warp/themes/* ~/.warp/themes/
 ```
 
-O baja uno solo desde este repositorio:
+O baja uno solo desde este repositorio, el `.yaml` y su fondo `.png` juntos:
 
 ```sh
 mkdir -p ~/.warp/themes
-curl -fsSL -o ~/.warp/themes/atacama_noche_estrellada.yaml https://raw.githubusercontent.com/commentemeapp/atacama-theme/main/warp/atacama_noche_estrellada.yaml
+for f in atacama_noche_estrellada.yaml atacama_noche_estrellada.png; do
+  curl -fsSL -o ~/.warp/themes/$f https://raw.githubusercontent.com/commentemeapp/atacama-theme/main/warp/$f
+done
 ```
 
 Linux: la carpeta es `${XDG_DATA_HOME:-$HOME/.local/share}/warp-terminal/themes/`. Windows: `%APPDATA%\warp\Warp\data\themes\`.
@@ -47,7 +49,8 @@ En «Agent font» deja la fuente del sistema.
 ## Que incluye
 
 - Los seis `.yaml`: fondo, texto, acento, cursor y los 16 colores ANSI, todos de los tokens del Atacama 2.0 (`tokens/atacama.css`, en la raíz).
-- `build.mjs`: `node warp/build.mjs --check` confirma que están los seis y que cada color sale de los tokens.
+- Los seis `.png` de fondo (2560 × 1600): la Textura de ladrillos transparente y el cielo estrellado, en el color de cada marca, de día y de noche. Salen del sistema de diseño de la commente.me, con las mismas piezas de los sitios.
+- `build.mjs`: `node warp/build.mjs --check` confirma que están los seis, que cada uno tiene su fondo y que cada color sale de los tokens.
 
 ## Contribuir · Licencia
 
