@@ -1,5 +1,5 @@
-// Gate do port VS Code: JSON válido, caminhos dos ícones existentes e toda cor dos temas
-// saindo do palette.json (fonte única) ou dos tokens da marca listados abaixo.
+// Gate do port VS Code: JSON válido, caminhos dos ícones existentes e toda cor dos temas saindo
+// dos tokens do Atacama 2.0 (tokens/atacama.css, a cópia do handoff 2.0 na raiz do repositório).
 import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 
@@ -7,21 +7,26 @@ const raiz = new URL("..", import.meta.url).pathname;
 const ler = (p) => JSON.parse(readFileSync(join(raiz, p), "utf8"));
 const erros = [];
 
-const paleta = ler("../palette.json");
-const permitidas = new Set();
-const coletar = (o) => {
-	for (const v of Object.values(o)) {
-		if (typeof v === "string" && /^#[0-9A-F]{6}/i.test(v)) permitidas.add(v.slice(0, 7).toUpperCase());
-		else if (v && typeof v === "object") coletar(v);
-	}
-};
-coletar(paleta.flavors);
+const css = readFileSync(join(raiz, "../tokens/atacama.css"), "utf8");
+const permitidas = new Set((css.match(/#[0-9A-Fa-f]{6}\b/g) || []).map((h) => h.toUpperCase()));
 
-// Tokens da marca (tokens.css) usados no workbench, e o preto das sombras.
-const tokens = { "#0A6390": "--azul-profundo", "#F2F8FB": "--seleccion-fondo", "#B7C6CE": "--borde-campo", "#000000": "sombra" };
-// Vieram do kit Atacama 1.5 sem estar na paleta nem nos tokens. Pendente de decisão:
-// entrar no palette.json ou ser trocadas por uma cor de lá.
-const pendentes = { "#2C3A41": "dia", "#EEF3F5": "dia", "#E6ECEF": "dia", "#C3D0D7": "noche", "#2E5568": "noche" };
+// O preto das sombras.
+const tokens = { "#000000": "sombra" };
+// Vieram do atacama-tema-2.0.0.vsix (30-11-2026) sem estar nos tokens. Pendente de decisão:
+// entrar no Figma e no atacama.css, ou ser trocadas por uma cor de lá.
+const pendentes = {
+	"#004260": "cielo noche",
+	"#0F1E2D": "noches",
+	"#1B5242": "cacto noche",
+	"#41566A": "noches",
+	"#503976": "flor noche",
+	"#6F8798": "noches",
+	"#A9B6BD": "días",
+	"#B0502F": "días",
+	"#E6A07F": "noches",
+	"#EEF2F5": "días",
+	"#F7F9FA": "días",
+};
 
 const pkg = ler("package.json");
 for (const t of pkg.contributes.themes) {

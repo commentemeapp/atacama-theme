@@ -1,0 +1,25 @@
+name: 'Atacama Oasis'
+accent: '#226652'
+cursor: '#226652'
+background: '#FFFFFF'
+foreground: '#14212A'
+details: lighter
+terminal_colors:
+  normal:
+    black: '#14212A'
+    red: '#D92D2D'
+    green: '#16734A'
+    yellow: '#B37A00'
+    blue: '#005278'
+    magenta: '#8B5CC4'
+    cyan: '#2D6990'
+    white: '#D9E2E7'
+  bright:
+    black: '#56666F'
+    red: '#B82222'
+    green: '#1E9460'
+    yellow: '#8A5A00'
+    blue: '#0A6390'
+    magenta: '#634691'
+    cyan: '#3D8FC2'
+    white: '#F3F6F8'

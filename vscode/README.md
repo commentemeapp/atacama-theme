@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Atacama Theme · Tema oscuro y claro con la paleta del desierto de Atacama.">
+  <img src="assets/banner.png" width="100%" alt="Atacama Theme · Seis temas de la commente.me, de día y de noche.">
 </p>
 
 # Atacama Theme
 
-**Tema oscuro y claro para VS Code con la paleta del desierto de Atacama: azul profundo, amarillo de acento, todo lo demás en silencio.**
+**Seis temas para VS Code con los colores del Atacama 2.0, el sistema de diseño de la commente.me: uno de día y uno de noche para commente.me, integram.me y smlk.me.**
 
 [![versión](https://img.shields.io/github/package-json/v/commentemeapp/atacama-theme/main?filename=vscode%2Fpackage.json&label=versi%C3%B3n&labelColor=005278&color=FFBD38)](https://marketplace.visualstudio.com/items?itemName=commenteme.atacama-theme)
 [![licencia](https://img.shields.io/github/license/commentemeapp/atacama-theme?label=licencia&labelColor=005278&color=FFBD38)](./LICENSE)
@@ -17,52 +17,60 @@ En Quick Open de VS Code (`Cmd/Ctrl + P`):
 ext install commenteme.atacama-theme
 ```
 
-Desde el terminal, `code --install-extension commenteme.atacama-theme`. En Cursor, Windsurf y VSCodium se instala desde Open VSX con el mismo nombre. Requiere VS Code `>= 1.70.0`.
+Desde el terminal, `code --install-extension commenteme.atacama-theme`. En Cursor, Windsurf y VSCodium se instala desde Open VSX con el mismo nombre. Requiere VS Code `>= 1.85.0`.
 
 ## Uso rápido
 
-`Cmd/Ctrl + K`, `Cmd/Ctrl + T` y elige **Atacama Noche** o **Atacama Día**. Para fijarlo en un repositorio, en `.vscode/settings.json`:
+`Cmd/Ctrl + K`, `Cmd/Ctrl + T` y elige un tema Atacama. Para fijarlo en un repositorio, en `.vscode/settings.json`:
 
 ```json
 {
-  "workbench.colorTheme": "Atacama Noche",
+  "workbench.colorTheme": "Atacama Noche Estrellada",
   "workbench.iconTheme": "atacama-icons",
   "workbench.productIconTheme": "atacama-product-icons"
 }
 ```
 
+### Fuentes
+
+Un tema de VS Code solo lleva colores; la fuente va en la configuración. Desde el Atacama 2.0 son las fuentes del sistema, la misma pila de GitHub, y no hay nada que descargar: cada computador muestra la suya (SF Mono o Menlo en el Mac, Consolas en Windows). El comando **Atacama: usar las fuentes del sistema** escribe esto en tu configuración:
+
+```json
+"editor.fontFamily": "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace",
+"editor.fontLigatures": false,
+"terminal.integrated.fontFamily": "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace",
+"markdown.preview.fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'"
+```
+
+La primera vez que eliges un tema Atacama, la extensión te ofrece aplicarlas una sola vez. Nunca cambia tu configuración sin que lo pidas.
+
 ## Que incluye
 
-Una extensión, tres tipos de tema:
+Una extensión, tres tipos de tema y un comando:
 
 | Tipo | Nombre | Como activarlo |
 |---|---|---|
-| Color Theme | Atacama Noche · Atacama Día | `Preferences: Color Theme` |
+| Color Theme | los seis Atacama | `Preferences: Color Theme` |
 | File Icon Theme | Atacama Icons | `Preferences: File Icon Theme` |
 | Product Icon Theme | Atacama Product Icons | `Preferences: Product Icon Theme` |
+| Comando | Atacama: usar las fuentes del sistema | `Cmd/Ctrl + Shift + P` |
 
-| Sabor | Fondo | Acento |
-|---|---|---|
-| Atacama Noche | `#0F1F29` | `#FFBD38` |
-| Atacama Día | `#FFFFFF` | `#005278` |
+| Tema | Marca | Fondo | Acento |
+|---|---|---|---|
+| Atacama Cielo Abierto | commente.me | `#FFFFFF` | `#005278` |
+| Atacama Noche Estrellada | commente.me | `#0B1724` | `#7FBBD8` |
+| Atacama Oasis | integram.me | `#FFFFFF` | `#226652` |
+| Atacama Noche de Oasis | integram.me | `#0B1724` | `#85BBA9` |
+| Atacama Flor del Desierto | smlk.me | `#FFFFFF` | `#634691` |
+| Atacama Noche Florida | smlk.me | `#0B1724` | `#BCA0DD` |
 
-La barra de estado va siempre en azul; el cursor y la pestaña activa, en amarillo (azul en Día). Las carpetas llevan un cuadrado de color en la esquina según el grupo: VTEX, Shopify, compartidas, IA (`.claude`, `skills`, `plugins`) y `.dante`.
+**Vienes de la 1.x?** Atacama Noche y Atacama Día ya no existen: elige Atacama Noche Estrellada o Atacama Cielo Abierto, que son los de la commente.me.
 
-### Sintaxis
-
-| Rol | Noche | Día |
-|---|---|---|
-| Palabra clave | `#FFBD38` | `#005278` |
-| String | `#E9D7AC` | `#8A5A00` |
-| Propiedad / tag | `#7FBBD8` | `#1F6F96` |
-| Función | `#B5E3C9` | `#1F7A5C` |
-| Tipo / componente | `#F7A1B8` | `#B3123F` |
-| Constante / número | `#C9B6FF` | `#6A4BC4` |
-| Comentario | `#6F8692` | `#5C6D75` |
+Las carpetas llevan un cuadrado de color en la esquina según el grupo: VTEX, Shopify, compartidas, IA (`.claude`, `skills`, `plugins`) y `.dante`.
 
 ## Por que existe
 
-Nació en el equipo que construye tiendas en VTEX IO, Shopify y Adobe Commerce, y es público, sin costo. La paleta vive en un solo archivo, `palette.json`, en la raíz del repositorio: cada port sale de ahí, y los de Zed, Neovim y los terminales vienen después.
+Nació en el equipo que construye tiendas en VTEX IO, Shopify y Adobe Commerce, y es público, sin costo. Cada color sale de los tokens del Atacama 2.0 (`tokens/atacama.css`, en la raíz del repositorio), los mismos del Figma de la commente.me.
 
 ## Documentación
 
@@ -72,7 +80,7 @@ Nació en el equipo que construye tiendas en VTEX IO, Shopify y Adobe Commerce, 
 git clone https://github.com/commentemeapp/atacama-theme.git
 cd atacama-theme/vscode
 npm install
-npm run check         # valida los JSON y que cada color salga de palette.json o de los tokens
+npm run check         # valida los JSON y que cada color salga de tokens/atacama.css
 npm run build:icons   # genera la fuente de Atacama Product Icons
 npm run package       # genera el .vsix
 ```
@@ -92,10 +100,10 @@ npm run publish:ovsx      # Open VSX (Cursor, Windsurf, VSCodium)
 
 ## Contribuir · Licencia
 
-Conventional Commits; rama saliendo de `dev` y PR contra `dev`. Para un color nuevo, cambia `palette.json` primero.
+Conventional Commits; rama saliendo de `dev` y PR contra `dev`. Un color nuevo entra primero en el Figma y en `tokens/atacama.css`.
 
 [MIT](./LICENSE)
 
 ---
 
-Hecho por [commente.me](https://commente.me) · hablecon@commente.me
+Hecho por [commente.me](https://www.commente.me) · hablecon@commente.me

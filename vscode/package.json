@@ -1,8 +1,8 @@
 {
   "name": "atacama-theme",
   "displayName": "Atacama Theme",
-  "description": "Tema oscuro y claro con la paleta del desierto de Atacama: azul profundo y amarillo de acento. Colores, íconos de archivo e íconos del producto.",
-  "version": "1.0.1",
+  "description": "Seis temas Atacama de la commente.me (Cielo Abierto, Noche Estrellada, Oasis, Noche de Oasis, Flor del Desierto y Noche Florida), con íconos de archivo, íconos del producto y un comando que pone las fuentes del sistema, la misma pila de GitHub.",
+  "version": "2.0.0",
   "publisher": "commenteme",
   "license": "MIT",
   "icon": "icon.png",
@@ -20,20 +20,26 @@
     "url": "https://github.com/commentemeapp/atacama-theme/issues"
   },
   "engines": {
-    "vscode": "^1.70.0"
+    "vscode": "^1.85.0"
   },
   "categories": [
     "Themes"
   ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "keywords": [
     "atacama",
+    "commente.me",
+    "integram.me",
+    "smlk.me",
     "theme",
+    "tema",
     "dark theme",
     "light theme",
     "icon theme",
     "product icon theme",
-    "blue",
-    "yellow",
     "vtex",
     "shopify",
     "adobe commerce"
@@ -41,14 +47,34 @@
   "contributes": {
     "themes": [
       {
-        "label": "Atacama Noche",
-        "uiTheme": "vs-dark",
-        "path": "./themes/atacama-noche-color-theme.json"
+        "label": "Atacama Cielo Abierto",
+        "uiTheme": "vs",
+        "path": "./themes/atacama-cielo-dia-color-theme.json"
       },
       {
-        "label": "Atacama Día",
+        "label": "Atacama Noche Estrellada",
+        "uiTheme": "vs-dark",
+        "path": "./themes/atacama-cielo-noche-color-theme.json"
+      },
+      {
+        "label": "Atacama Oasis",
         "uiTheme": "vs",
-        "path": "./themes/atacama-dia-color-theme.json"
+        "path": "./themes/atacama-cacto-dia-color-theme.json"
+      },
+      {
+        "label": "Atacama Noche de Oasis",
+        "uiTheme": "vs-dark",
+        "path": "./themes/atacama-cacto-noche-color-theme.json"
+      },
+      {
+        "label": "Atacama Flor del Desierto",
+        "uiTheme": "vs",
+        "path": "./themes/atacama-flor-dia-color-theme.json"
+      },
+      {
+        "label": "Atacama Noche Florida",
+        "uiTheme": "vs-dark",
+        "path": "./themes/atacama-flor-noche-color-theme.json"
       }
     ],
     "iconThemes": [
@@ -63,6 +89,12 @@
         "id": "atacama-product-icons",
         "label": "Atacama Product Icons",
         "path": "./product-icons/commente-product-icon-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "atacama.usarFuentes",
+        "title": "Atacama: usar las fuentes del sistema"
       }
     ]
   },
