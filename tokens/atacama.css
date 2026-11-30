@@ -1,0 +1,190 @@
+/* Atacama 2.0 · tokens da commente.me
+   Fonte da verdade: Figma "commente.me" (variáveis Atacama · Primitivos, Color, Tipo, Medidas, Layout; estilos Sombra/).
+   Primitivos levam o prefixo --p- para não colidir com os semânticos. Em componente, use só os semânticos.
+   Tema: Día no :root; Noche só nos apps, com <html data-tema="noche">. Marca do app: <html data-marca="commente|integram|smlk"> (Cielo, Cacto, Flor); sem atributo = commente. Celular: abaixo de 768.
+   Fonte: a do sistema, a mesma pilha do GitHub; nada é baixado. No Figma as variáveis familia/sans e familia/mono usam Inter e JetBrains Mono como substitutas. */
+
+:root {
+  /* Primitivos · cor */
+  --p-azul: #005278; --p-azul-hover: #00405E; --p-azul-noche: #003B57; --p-azul-profundo: #0A6390;
+  --p-azul-medio: #2E86AE; --p-azul-claro: #7FBBD8; --p-azul-50: #E6F0F5; --p-azul-25: #F2F8FB;
+  --p-amarillo: #FFBD38; --p-amarillo-hover: #F2AC1F; --p-amarillo-50: #FFF1D1; --p-amarillo-100: #FFE0A3;
+  --p-amarillo-300: #FFD07A; --p-amarillo-700: #B37A00; --p-amarillo-800: #8A5A00; --p-amarillo-850: #5C4718; --p-amarillo-900: #3A2E10;
+  --p-papel: #FFFFFF; --p-papel-gris: #F3F6F8; --p-borde: #D9E2E7; --p-borde-campo: #7D909A;
+  --p-texto-deshabilitado: #8B9AA2; --p-texto-suave: #56666F; --p-tinta: #14212A;
+  --p-rojo: #D92D2D; --p-rojo-hover: #B82222; --p-rojo-texto: #A61B1B; --p-rojo-400: #FF7A72;
+  --p-rojo-borde-suave: #F5B8B4; --p-rojo-fondo: #FDE5E3; --p-rojo-fondo-suave: #FFF5F4; --p-rojo-700: #6B2422; --p-rojo-900: #3A1716;
+  --p-verde: #1E9460; --p-verde-700: #16734A; --p-verde-300: #6FD3A0; --p-verde-100: #BDE5CE; --p-verde-50: #E3F4EA; --p-verde-850: #1E4B37; --p-verde-900: #122E22;
+  --p-noche-950: #07111A; --p-noche-900: #0B1724; --p-noche-800: #101F2E; --p-noche-750: #17293B; --p-noche-700: #223649;
+  --p-noche-500: #5F7587; --p-noche-300: #9DB2C1; --p-noche-100: #E7EEF3; --p-noche-50: #F1F5F8;
+  --p-azul-cielo: #8CCAE8; --p-azul-cielo-hover: #A9D9F0;
+  /* Desierto: só gráficos (dato-*), nunca botão, fundo ou texto corrido */
+  --p-salar: #3D8FC2; --p-salar-noche: #4FA8DE; --p-cacto: #2D8A6A; --p-cacto-noche: #5FCB9E;
+  --p-roca: #C4553A; --p-roca-noche: #F08A6E; --p-flor: #8B5CC4; --p-flor-noche: #B99AF0; --p-sol: #E6A11F;
+  /* Escalas Desierto (1.9): as de Cacto e Flor também são a cor de app do integram.me e do smlk.me */
+  --p-salar-50: #ECF4F9; --p-salar-100: #D4E6F2; --p-salar-300: #8EBEDC; --p-salar-700: #2D6990; --p-salar-800: #22506E; --p-salar-900: #17374C;
+  --p-cacto-50: #EAF3F0; --p-cacto-100: #D1E5DE; --p-cacto-300: #85BBA9; --p-cacto-700: #226652; --p-cacto-800: #1A4E42; --p-cacto-900: #123532;
+  --p-roca-50: #F9EEEB; --p-roca-100: #F2DAD4; --p-roca-300: #DD9C8D; --p-roca-700: #8B4130; --p-roca-800: #66332A; --p-roca-900: #402524;
+  --p-flor-50: #F3EFF9; --p-flor-100: #E5DBF2; --p-flor-300: #BCA0DD; --p-flor-700: #634691; --p-flor-800: #49376F; --p-flor-900: #2F284D;
+  --p-sol-50: #FCF6E9; --p-sol-100: #F9EACE; --p-sol-300: #F0C87D; --p-sol-700: #A3761E; --p-sol-800: #77591D; --p-sol-900: #4A3C1C;
+  --p-whatsapp: #25D366;
+  --p-vtex: #F71963; --p-shopify: #95BF47; --p-adobe-commerce: #F26322;
+  --p-velo: rgba(0, 40, 60, .45); --p-velo-noche: rgba(4, 12, 17, .7); --p-foco-anillo: rgba(127, 187, 216, .45);
+
+  /* Semânticos · Día */
+  --fondo: var(--p-papel); --superficie: var(--p-papel); --superficie-2: var(--p-papel-gris); --superficie-alta: var(--p-papel);
+  --seleccion-fondo: var(--p-azul-25); --velo: var(--p-velo);
+  --texto: var(--p-tinta); --texto-suave: var(--p-texto-suave); --texto-deshabilitado: var(--p-texto-deshabilitado);
+  --sobre-base: var(--p-papel); --sobre-acento: var(--p-tinta);
+  --base: var(--p-azul); --base-hover: var(--p-azul-hover); --acento: var(--p-amarillo); --acento-hover: var(--p-amarillo-hover);
+  --marca-realce: var(--p-azul); --azul-claro: var(--p-azul-claro); --marca-fija: var(--p-azul); --sobre-marca: var(--p-papel);
+  --ladrillo-tile: var(--p-azul-hover); --ladrillo-halo: var(--p-azul-profundo);
+  --borde: var(--p-borde); --borde-campo: var(--p-borde-campo); --foco-anillo: var(--p-foco-anillo);
+  --error: var(--p-rojo); --error-hover: var(--p-rojo-hover); --error-texto: var(--p-rojo-texto);
+  --error-fondo: var(--p-rojo-fondo); --error-fondo-suave: var(--p-rojo-fondo-suave); --error-borde-suave: var(--p-rojo-borde-suave);
+  --info-fondo: var(--p-azul-50);
+  --atencion-fondo: var(--p-amarillo-50); --atencion-borde: var(--p-amarillo-100); --atencion-icono: var(--p-amarillo-700); --atencion-texto: var(--p-amarillo-800);
+  --exito: var(--p-verde-700); --exito-fondo: var(--p-verde-50); --exito-icono: var(--p-verde); --exito-borde: var(--p-verde-100);
+  --activo-nav-fondo: var(--p-azul-50); --activo-nav: var(--p-amarillo);
+  --dato-1: var(--p-azul); --dato-2: var(--p-salar); --dato-3: var(--p-cacto); --dato-4: var(--p-roca); --dato-5: var(--p-flor); --dato-6: var(--p-sol); --dato-comparacion: var(--p-borde-campo);
+  --vtex: var(--p-vtex); --shopify: var(--p-shopify); --adobe-commerce: var(--p-adobe-commerce); --whatsapp: var(--p-whatsapp);
+  --toast-fondo: var(--p-tinta); --toast-texto: var(--p-papel); --toast-ok: var(--p-verde-300); --toast-error: var(--p-rojo-400);
+  --qr-fondo: var(--p-papel); --qr-tinta: var(--p-tinta);
+
+  /* Letra */
+  /* Fonte do sistema em tudo, a mesma pilha do GitHub (27-11-2026): sem @font-face e sem CDN de fonte. */
+  --fonte: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  --fonte-titulo: var(--fonte); --fonte-sistema: var(--fonte); /* apelidos antigos, mesma fonte */
+  --fonte-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; /* código, SKUs longos, logs; sem ligaduras */
+  --peso-fino: 300; --peso-texto: 400; --peso-medio: 500; --peso-forte: 600; --peso-titulo: 700; --peso-display: 800;
+  --sitio-display-tamano: 64px; --sitio-display-linea: 64px;
+  --sitio-h1-tamano: 48px; --sitio-h1-linea: 50px;
+  --sitio-h2-tamano: 36px; --sitio-h2-linea: 40px;
+  --sitio-h3-tamano: 24px; --sitio-h3-linea: 30px;
+  --sitio-numero-tamano: 48px; --sitio-numero-linea: 48px;
+  --sitio-titulo-de-carton-tamano: 20px; --sitio-titulo-de-carton-linea: 26px;
+  --sitio-apoyo-tamano: 18px; --sitio-apoyo-linea: 28px;
+  --app-acceso-titulo-tamano: 32px; --app-acceso-titulo-linea: 40px;
+  --app-titulo-tamano: 24px; --app-titulo-linea: 32px;
+  --app-indicador-tamano: 32px;
+
+  /* Espaço, raio, altura, grossura */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-10: 40px; --s-12: 48px; --s-16: 64px; --s-22: 88px; --s-24: 96px;
+  --r-0: 0px; --r-2: 2px; --r-4: 4px; --r-6: 6px; --r-8: 8px; --r-12: 12px; --r-16: 16px; --r-20: 20px; --r-24: 24px; --r-pill: 999px;
+  --r-nav: var(--r-0); --r-barra: var(--r-2); --r-leyenda: var(--r-2); --r-tecla: var(--r-4); --r-check: var(--r-4);
+  --r-chip: var(--r-6); --r-sub: var(--r-6); --r-control: var(--r-8); --r-panel: var(--r-12); --r-modal: var(--r-16); --r-burbuja: var(--r-16); --r-tile: var(--r-24);
+  --h-xs: 28px; --h-sm: 32px; --h-filtro: 36px; --h-nav: 36px; --h-md: 40px; --h-cuenta: 44px; --h-lg: 42px; --h-oauth: 42px; /* botão nunca passa de 42 */
+  --h-campo-sitio: 52px; --h-cta-sitio: 42px; --h-topbar: 60px;
+  --grosor-borde: 1px; --grosor-borde-fuerte: 2px; --grosor-foco: 3px;
+
+  /* Sombras (Sombra/) */
+  --sombra-1: 0 1px 2px rgba(0, 59, 87, .05);
+  --sombra-2: 0 1px 3px rgba(0, 59, 87, .05), 0 8px 24px -8px rgba(0, 59, 87, .10);
+  --sombra-modal: 0 2px 6px rgba(0, 59, 87, .05), 0 24px 48px -16px rgba(0, 59, 87, .14);
+  --sombra-toast: 0 2px 6px rgba(0, 59, 87, .06), 0 12px 32px -12px rgba(0, 59, 87, .16);
+  --sombra-vitrina: 0 1px 2px rgba(0, 59, 87, .04), 0 24px 64px -24px rgba(0, 59, 87, .12);
+  --foco: 0 0 0 3px var(--foco-anillo);
+
+  /* Layout */
+  --grade-columnas: 12; --grade-medianil: 24px; --grade-margen: 36px; --grade-columna: 92px; /* na tela de 1440 */
+  --grade-columnas-menu: 3; --grade-columnas-producto: 3;
+  --contenido-max-sitio: 1440px; --contenido-max-texto: 680px; --contenido-max-app: 1440px;
+  --app-menu-lateral: 280px; --app-menu-compacto: 64px; --app-panel-secundario: 216px; --app-respiro: var(--s-8);
+  --sitio-entre-secciones: var(--s-22);
+  --quiebre-tablet: 768px; --quiebre-desktop: 1280px; --quiebre-amplio: 1512px; /* em @media, escreva o número */
+
+  /* Ícones: uma cor, traço 1,5 em 24 */
+  --icono-trazo: var(--base); --icono-grosor: 1.5px;
+
+  /* Movimento e camadas */
+  --movimiento-rapido: 120ms; --movimiento-normal: 200ms; --movimiento-lento: 320ms; --movimiento-toast: 5000ms; --movimiento-espera-tooltip: 400ms;
+  --curva-estandar: cubic-bezier(.2, 0, 0, 1); --curva-salida: cubic-bezier(.4, 0, 1, 1);
+  --capa-base: 0; --capa-barra: 100; --capa-menu: 200; --capa-velo: 300; --capa-modal: 310; --capa-toast: 400; --capa-tooltip: 500;
+}
+
+/* Noche: só nos apps (app.integram.me e lector.integram.me). Sites, OPS, loja, e-mails e peças são sempre Día. */
+:root[data-tema="noche"] {
+  --icono-trazo: var(--texto);
+  --fondo: var(--p-noche-900); --superficie: var(--p-noche-900); --superficie-2: var(--p-noche-950); --superficie-alta: var(--p-noche-800);
+  --seleccion-fondo: var(--p-noche-750); --velo: var(--p-velo-noche);
+  --texto: var(--p-noche-100); --texto-suave: var(--p-noche-300); --texto-deshabilitado: var(--p-noche-500);
+  --sobre-base: var(--p-noche-950); --base: var(--p-azul-cielo); --base-hover: var(--p-azul-cielo-hover); --marca-realce: var(--p-papel);
+  --borde: var(--p-noche-700); --borde-campo: var(--p-noche-500);
+  --error: var(--p-rojo-400); --error-hover: var(--p-rojo-400); --error-texto: var(--p-rojo-400);
+  --error-fondo: var(--p-rojo-900); --error-fondo-suave: var(--p-rojo-900); --error-borde-suave: var(--p-rojo-700);
+  --info-fondo: var(--p-noche-750);
+  --atencion-fondo: var(--p-amarillo-900); --atencion-borde: var(--p-amarillo-850); --atencion-icono: var(--p-amarillo); --atencion-texto: var(--p-amarillo-300);
+  --exito: var(--p-verde-300); --exito-fondo: var(--p-verde-900); --exito-icono: var(--p-verde-300); --exito-borde: var(--p-verde-850);
+  --activo-nav-fondo: var(--p-noche-750);
+  --dato-1: var(--p-azul-claro); --dato-2: var(--p-salar-noche); --dato-3: var(--p-cacto-noche); --dato-4: var(--p-roca-noche); --dato-5: var(--p-flor-noche); --dato-6: var(--p-amarillo); --dato-comparacion: var(--p-noche-500);
+  --toast-fondo: var(--p-noche-50); --toast-texto: var(--p-noche-950); --toast-ok: var(--p-verde-700); --toast-error: var(--p-rojo-texto);
+  color-scheme: dark;
+}
+
+/* Cor do app (Atacama · Cor do app). Sem data-marca vale Cielo (commente.me). */
+:root[data-marca="integram"] {
+  --base: var(--p-cacto-700); --base-hover: var(--p-cacto-800); --marca-realce: var(--p-cacto-700);
+  --seleccion-fondo: var(--p-cacto-50); --activo-nav-fondo: var(--p-cacto-50);
+  --dato-1: var(--p-cacto); --dato-2: var(--p-azul); --dato-3: var(--p-salar); --dato-4: var(--p-sol); --dato-5: var(--p-roca); --dato-6: var(--p-flor);
+}
+:root[data-marca="smlk"] {
+  --base: var(--p-flor-700); --base-hover: var(--p-flor-800); --marca-realce: var(--p-flor-700);
+  --seleccion-fondo: var(--p-flor-50); --activo-nav-fondo: var(--p-flor-50);
+  --dato-1: var(--p-flor); --dato-2: var(--p-azul); --dato-3: var(--p-roca); --dato-4: var(--p-salar); --dato-5: var(--p-cacto); --dato-6: var(--p-sol);
+}
+:root[data-tema="noche"][data-marca="integram"] {
+  --base: var(--p-cacto-noche); --base-hover: #85DBB6; --marca-realce: var(--p-papel);
+  --seleccion-fondo: var(--p-cacto-900); --activo-nav-fondo: var(--p-cacto-900);
+  --dato-1: var(--p-cacto-noche); --dato-2: var(--p-azul-claro); --dato-3: var(--p-salar-noche); --dato-4: var(--p-amarillo); --dato-5: var(--p-roca-noche); --dato-6: var(--p-flor-noche);
+}
+:root[data-tema="noche"][data-marca="smlk"] {
+  --base: var(--p-flor-noche); --base-hover: #CDB6F5; --marca-realce: var(--p-papel);
+  --seleccion-fondo: var(--p-flor-900); --activo-nav-fondo: var(--p-flor-900);
+  --dato-1: var(--p-flor-noche); --dato-2: var(--p-azul-claro); --dato-3: var(--p-roca-noche); --dato-4: var(--p-salar-noche); --dato-5: var(--p-cacto-noche); --dato-6: var(--p-amarillo);
+}
+/* Loja com a marca do lojista (20.56): o sistema gera --base, --base-hover, --marca-realce, --seleccion-fondo e --activo-nav-fondo
+   a partir das 3 cores, com contraste automático (texto branco no botão com 4,5:1 ou mais). Ex.: Construplaza #DC2D24 / #B8231B / #E53128 / #FCE9E8. */
+
+/* Vitrine (Loja · vitrine): estilos prontos. Clássico é o padrão; a cor vem sempre da marca (--base). */
+:root {
+  --loja-fundo: var(--p-papel); --loja-superficie: var(--p-papel); --loja-fundo-alt: var(--p-papel-gris);
+  --loja-texto: var(--p-tinta); --loja-texto-suave: var(--p-texto-suave); --loja-borda: var(--p-borde); --loja-borda-campo: var(--p-borde-campo);
+  --loja-raio-cartao: 12px; --loja-raio-botao: 8px; --loja-raio-selo: 6px;
+  --loja-fonte-titulo: var(--fonte); --loja-fonte-texto: var(--fonte); /* Clássico: fonte do sistema */ --loja-icone-traco: 1.5px;
+}
+[data-estilo="suave"] {
+  --loja-fundo: #FFFDFA; --loja-fundo-alt: #F6F1EA; --loja-texto: #2A211B; --loja-texto-suave: #6B5D52; --loja-borda: #E8DFD4; --loja-borda-campo: #94867A;
+  --loja-raio-cartao: 20px; --loja-raio-botao: 999px; --loja-raio-selo: 999px; --loja-fonte-titulo: "Fraunces", serif; --loja-fonte-texto: "Nunito Sans", sans-serif;
+}
+[data-estilo="editorial"] {
+  --loja-fundo-alt: #F5F5F4; --loja-texto: #1C1917; --loja-texto-suave: #57534E; --loja-borda: #E7E5E4; --loja-borda-campo: #8A8580;
+  --loja-raio-cartao: 0px; --loja-raio-botao: 0px; --loja-raio-selo: 0px; --loja-fonte-titulo: "Playfair Display", serif; --loja-fonte-texto: "Inter", sans-serif; --loja-icone-traco: 1.25px;
+}
+[data-estilo="natural"] {
+  --loja-fundo: #FFFDFA; --loja-fundo-alt: #F6F1EA; --loja-texto: #2A211B; --loja-texto-suave: #6B5D52; --loja-borda: #E8DFD4; --loja-borda-campo: #94867A;
+  --loja-raio-botao: 10px; --loja-fonte-titulo: "DM Serif Display", serif; --loja-fonte-texto: "DM Sans", sans-serif;
+}
+/* Fontes da loja: só na vitrine e só do catálogo do Google Fonts, servidas do CDN da commente.me. App, sites e Admin usam sempre Atacama. */
+
+/* Celular */
+@media (max-width: 767px) {
+  :root {
+    --sitio-display-tamano: 36px; --sitio-display-linea: 40px;
+    --sitio-h1-tamano: 30px; --sitio-h1-linea: 34px;
+    --sitio-h2-tamano: 24px; --sitio-h2-linea: 30px;
+    --sitio-h3-tamano: 20px; --sitio-h3-linea: 26px;
+    --sitio-numero-tamano: 32px; --sitio-numero-linea: 36px;
+    --sitio-titulo-de-carton-tamano: 17px; --sitio-titulo-de-carton-linea: 24px;
+    --sitio-apoyo-tamano: 16px; --sitio-apoyo-linea: 24px;
+    --app-acceso-titulo-tamano: 24px; --app-acceso-titulo-linea: 30px;
+    --app-titulo-tamano: 22px; --app-titulo-linea: 28px;
+    --app-indicador-tamano: 26px;
+    --grade-columnas: 4; --grade-medianil: 16px; --grade-margen: 16px; --grade-columnas-producto: 2;
+    --app-respiro: var(--s-4); --sitio-entre-secciones: var(--s-16);
+  }
+}
+
+/* Sem animação para quem pediu */
+@media (prefers-reduced-motion: reduce) {
+  :root { --movimiento-rapido: 0ms; --movimiento-normal: 0ms; --movimiento-lento: 0ms; }
+}
