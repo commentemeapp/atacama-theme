@@ -19,11 +19,11 @@ Baja `atacama-temas-warp.zip` de la [última versión](https://github.com/commen
 mkdir -p ~/.warp/themes && cp atacama-warp/themes/* ~/.warp/themes/
 ```
 
-O baja uno solo desde este repositorio, el `.yaml` y su fondo `.png` juntos:
+O baja uno solo desde este repositorio, el `.yaml` y su fondo `.jpg` juntos:
 
 ```sh
 mkdir -p ~/.warp/themes
-for f in atacama_noche_estrellada.yaml atacama_noche_estrellada.png; do
+for f in atacama_noche_estrellada.yaml atacama_noche_estrellada.jpg; do
   curl -fsSL -o ~/.warp/themes/$f https://raw.githubusercontent.com/commentemeapp/atacama-theme/main/warp/$f
 done
 ```
@@ -49,7 +49,7 @@ En «Agent font» deja la fuente del sistema.
 ## Que incluye
 
 - Los seis `.yaml`: fondo, texto, acento, cursor y los 16 colores ANSI, todos de los tokens del Atacama 2.0 (`tokens/atacama.css`, en la raíz).
-- Los seis `.png` de fondo (2560 × 1600): la Textura de ladrillos transparente y el cielo estrellado, en el color de cada marca, de día y de noche. Salen del sistema de diseño de la commente.me, con las mismas piezas de los sitios.
+- Los seis `.jpg` de fondo (2560 × 1600; Warp solo acepta JPG): la Textura de ladrillos transparente y el cielo estrellado, en el color de cada marca, de día y de noche. Salen del sistema de diseño de la commente.me, con las mismas piezas de los sitios.
 - `build.mjs`: `node warp/build.mjs --check` confirma que están los seis, que cada uno tiene su fondo y que cada color sale de los tokens.
 
 ## Contribuir · Licencia

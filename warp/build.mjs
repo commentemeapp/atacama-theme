@@ -33,6 +33,7 @@ for (const f of presentes) {
 	// O fundo (Textura de ladrillos e Cielo estrellado, gerado pelo design-system: scripts/warp/fondos.mjs).
 	const imagem = texto.match(/^background_image:\n\s+path: '([^']+)'/m)?.[1];
 	if (!imagem) erros.push(`${f}: sem background_image`);
+	else if (!/\.jpe?g$/i.test(imagem)) erros.push(`${f}: ${imagem} precisa ser JPG (o Warp só aceita JPG)`);
 	else if (!existsSync(join(pasta, imagem))) erros.push(`${f}: ${imagem} não existe`);
 	for (const h of new Set((texto.match(/#[0-9A-Fa-f]{6}\b/g) || []).map((x) => x.toUpperCase())))
 		if (!tokens.has(h)) erros.push(`${f}: ${h} fora do tokens/atacama.css`);

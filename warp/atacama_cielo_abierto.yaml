@@ -4,7 +4,7 @@ cursor: '#005278'
 background: '#FFFFFF'
 foreground: '#14212A'
 background_image:
-  path: 'atacama_cielo_abierto.png'
+  path: 'atacama_cielo_abierto.jpg'
   opacity: 100
 details: lighter
 terminal_colors:
