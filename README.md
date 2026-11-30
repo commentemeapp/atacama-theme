@@ -4,7 +4,7 @@
 
 **Seis temas con los colores del Atacama 2.0, el sistema de diseño de la commente.me: uno de día y uno de noche para commente.me, integram.me y smlk.me.**
 
-Versión 2.0.0 · estable. Cambios en [vscode/CHANGELOG.md](./vscode/CHANGELOG.md).
+Versión 2.1.0 · estable. Cambios en [vscode/CHANGELOG.md](./vscode/CHANGELOG.md).
 
 ## Instalación
 
