@@ -1,36 +1,53 @@
 # Atacama Theme · Warp
 
-**Los tres sabores de Atacama Theme para el terminal Warp: Noche, Día y Azul.**
+**Los seis temas Atacama para el terminal Warp: uno de día y uno de noche para cada marca de la commente.me.**
 
-| Sabor | Fondo | Acento | Uso |
-|---|---|---|---|
-| **Atacama Noche** | `#0B1820` | `#FFBD38` | Terminal oscuro |
-| **Atacama Día** | `#F4F6F7` | `#005278` | Terminal claro |
-| **Atacama Azul** | azul `#005278` → `#0B1820` | `#FFBD38` | Demos y grabaciones |
+| Tema | Marca | Fondo | Acento |
+| --- | --- | --- | --- |
+| **Atacama Cielo Abierto** | commente.me | `#FFFFFF` | `#005278` |
+| **Atacama Noche Estrellada** | commente.me | `#0B1724` | `#7FBBD8` |
+| **Atacama Oasis** | integram.me | `#FFFFFF` | `#226652` |
+| **Atacama Noche de Oasis** | integram.me | `#0B1724` | `#85BBA9` |
+| **Atacama Flor del Desierto** | smlk.me | `#FFFFFF` | `#634691` |
+| **Atacama Noche Florida** | smlk.me | `#0B1724` | `#BCA0DD` |
 
 ## Instalación
 
-Copia los `.yaml` a la carpeta de temas de Warp.
+Baja `atacama-temas-warp.zip` de la [última versión](https://github.com/commentemeapp/atacama-theme/releases/latest), descomprímelo y copia los temas:
 
-macOS:
+```sh
+mkdir -p ~/.warp/themes && cp atacama-warp/themes/*.yaml ~/.warp/themes/
+```
 
-```bash
+O baja uno solo desde este repositorio:
+
+```sh
 mkdir -p ~/.warp/themes
-curl -fsSL -o ~/.warp/themes/atacama_noche.yaml https://raw.githubusercontent.com/commentemeapp/atacama-theme/main/warp/atacama_noche.yaml
-curl -fsSL -o ~/.warp/themes/atacama_dia.yaml https://raw.githubusercontent.com/commentemeapp/atacama-theme/main/warp/atacama_dia.yaml
-curl -fsSL -o ~/.warp/themes/atacama_azul.yaml https://raw.githubusercontent.com/commentemeapp/atacama-theme/main/warp/atacama_azul.yaml
+curl -fsSL -o ~/.warp/themes/atacama_noche_estrellada.yaml https://raw.githubusercontent.com/commentemeapp/atacama-theme/main/warp/atacama_noche_estrellada.yaml
 ```
 
 Linux: la carpeta es `${XDG_DATA_HOME:-$HOME/.local/share}/warp-terminal/themes/`. Windows: `%APPDATA%\warp\Warp\data\themes\`.
 
 ## Uso rápido
 
-En Warp, **Settings › Appearance › Themes** y elige **Atacama Noche**, **Atacama Día** o **Atacama Azul**. Para seguir el modo del sistema, activa **Sync with OS** y elige Atacama Día para claro y Atacama Noche para oscuro.
+En Warp, **Settings › Appearance › Themes** y elige un tema Atacama. La primera vez Warp puede tardar unos minutos en verlos; si no aparecen, reinicia Warp. Para seguir el modo del sistema, activa **Sync with OS** y elige el de día para claro y el de noche para oscuro.
+
+### Fuente
+
+La fuente no va en el tema. Usa la mono del sistema: en **Settings › Appearance › Text** elige **Menlo**, que ya viene en el Mac, o **SF Mono** si la instalaste desde [developer.apple.com/fonts](https://developer.apple.com/fonts/); tamaño **14** y entrelínea **1,35**. La fuente y las ligaduras también van en `~/.warp/settings.toml`:
+
+```toml
+[appearance.text]
+font_name = "Menlo"
+ligature_rendering_enabled = false
+```
+
+En «Agent font» deja la fuente del sistema.
 
 ## Que incluye
 
-- `atacama_noche.yaml`, `atacama_dia.yaml` y `atacama_azul.yaml`: fondo, texto, acento, cursor y los 16 colores ANSI.
-- `build.mjs`: genera los tres desde el `palette.json` de la raíz, la fuente única de Atacama Theme. Nunca edites un `.yaml` a mano: cambia la paleta y corre `node warp/build.mjs`. `node warp/build.mjs --check` confirma que los archivos están al día.
+- Los seis `.yaml`: fondo, texto, acento, cursor y los 16 colores ANSI, todos de los tokens del Atacama 2.0 (`tokens/atacama.css`, en la raíz).
+- `build.mjs`: `node warp/build.mjs --check` confirma que están los seis y que cada color sale de los tokens.
 
 ## Contribuir · Licencia
 
@@ -38,4 +55,4 @@ Issues y pull requests en [commentemeapp/atacama-theme](https://github.com/comme
 
 ---
 
-Hecho por [commente.me](https://commente.me)
+Hecho por [commente.me](https://www.commente.me) · hablecon@commente.me

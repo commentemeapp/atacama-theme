@@ -1,0 +1,25 @@
+name: 'Atacama Noche Estrellada'
+accent: '#7FBBD8'
+cursor: '#7FBBD8'
+background: '#0B1724'
+foreground: '#E7EEF3'
+details: darker
+terminal_colors:
+  normal:
+    black: '#17293B'
+    red: '#FF7A72'
+    green: '#6FD3A0'
+    yellow: '#FFBD38'
+    blue: '#7FBBD8'
+    magenta: '#B99AF0'
+    cyan: '#8EBEDC'
+    white: '#E7EEF3'
+  bright:
+    black: '#5F7587'
+    red: '#F5B8B4'
+    green: '#BDE5CE'
+    yellow: '#FFD07A'
+    blue: '#A9D9F0'
+    magenta: '#BCA0DD'
+    cyan: '#A9D9F0'
+    white: '#FFFFFF'
