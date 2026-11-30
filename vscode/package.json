@@ -2,7 +2,7 @@
   "name": "atacama-theme",
   "displayName": "Atacama Theme",
   "description": "Seis temas Atacama de la commente.me (Cielo Abierto, Noche Estrellada, Oasis, Noche de Oasis, Flor del Desierto y Noche Florida), con íconos de archivo, íconos del producto y un comando que pone las fuentes del sistema, la misma pila de GitHub.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "publisher": "commenteme",
   "license": "MIT",
   "icon": "icon.png",

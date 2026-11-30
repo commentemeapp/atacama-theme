@@ -3,6 +3,9 @@ accent: '#634691'
 cursor: '#634691'
 background: '#FFFFFF'
 foreground: '#14212A'
+background_image:
+  path: 'atacama_flor_del_desierto.jpg'
+  opacity: 100
 details: lighter
 terminal_colors:
   normal:

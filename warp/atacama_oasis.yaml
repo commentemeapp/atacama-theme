@@ -3,6 +3,9 @@ accent: '#226652'
 cursor: '#226652'
 background: '#FFFFFF'
 foreground: '#14212A'
+background_image:
+  path: 'atacama_oasis.jpg'
+  opacity: 100
 details: lighter
 terminal_colors:
   normal:

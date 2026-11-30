@@ -3,6 +3,9 @@ accent: '#7FBBD8'
 cursor: '#7FBBD8'
 background: '#0B1724'
 foreground: '#E7EEF3'
+background_image:
+  path: 'atacama_noche_estrellada.jpg'
+  opacity: 100
 details: darker
 terminal_colors:
   normal:
