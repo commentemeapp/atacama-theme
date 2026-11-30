@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0 · 30-11-2026
+- **Warp:** cada uno de los seis temas trae su fondo JPG (2560 × 1600): la Textura de ladrillos transparente en el color de la marca y el cielo estrellado, de día y de noche. Copia el `.yaml` y el `.jpg` juntos a `~/.warp/themes`. El zip de la versión ya los incluye.
+- VS Code sin cambios.
+
 ## 2.0.0 · 30-11-2026
 - **Quiebre:** seis temas con los colores del Atacama 2.0, uno de día y uno de noche por marca: Atacama Cielo Abierto y Atacama Noche Estrellada (commente.me), Atacama Oasis y Atacama Noche de Oasis (integram.me), Atacama Flor del Desierto y Atacama Noche Florida (smlk.me). Atacama Noche y Atacama Día salen: elige Atacama Noche Estrellada o Atacama Cielo Abierto.
 - Comando **Atacama: usar las fuentes del sistema**: escribe la pila de GitHub (mono y sans) en la configuración del editor, la terminal y la vista de Markdown. La primera vez que eliges un tema Atacama, la extensión lo ofrece una sola vez.
